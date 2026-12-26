@@ -29,8 +29,8 @@ logger = logging.getLogger(__name__)
 WORKING_SCIHUB_DOMAINS = [
     "sci-hub.su",
     "sci-hub.red",
-    "sci-hub.ren"
-    "sci-hub.ru"
+    "sci-hub.ren",
+    "sci-hub.ru",
     "sci-hub.st",  # 186.2.163.201 - primary
     "sci-hub.box",  # 190.115.31.76 - fallback
 ]
